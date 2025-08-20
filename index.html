@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Student Registration System</h1>
+    <nav>
+      <a href="#register">Register</a>
+      <a href="#records">Records</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Registration Form -->
+    <section id="register">
+      <h2>Register a Student</h2>
+      <form id="student-form">
+        <label>Student Name
+          <input type="text" id="studentName" required />
+          <small id="errorName" class="error"></small>
+        </label>
+        <label>Student ID
+          <input type="text" id="studentId" required />
+          <small id="errorId" class="error"></small>
+        </label>
+        <label>Email
+          <input type="email" id="email" required />
+          <small id="errorEmail" class="error"></small>
+        </label>
+        <label>Contact No.
+          <input type="text" id="contact" required />
+          <small id="errorContact" class="error"></small>
+        </label>
+        <button type="submit" id="submitBtn">Add Student</button>
+        <button type="reset" id="resetBtn">Reset</button>
+      </form>
+    </section>
+
+    <!-- Records Section -->
+    <section id="records">
+      <h2>Registered Students</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Student Name</th>
+              <th>Student ID</th>
+              <th>Email</th>
+              <th>Contact</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="studentsBody"></tbody>
+        </table>
+      </div>
+      <p id="emptyState">No records yet. Add your first student above.</p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>&copy; <span id="year"></span> Student Registration System</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
